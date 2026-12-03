@@ -233,3 +233,9 @@ date,layer,road_type,file,rows,codes_present,codes_expected,missing_codes,status
 2026-11-30,loop,3,kinki_loop_5m_road3_20261130.csv.gz,23541,287,288,0945,complete_with_gaps,2026-12-02T14:59:38+0900
 2026-12-01,cctv,1,kinki_cctv_5m_road1_20261201.csv.gz,288,288,288,,complete,2026-12-02T14:58:30+0900
 2026-12-01,cctv,3,kinki_cctv_5m_road3_20261201.csv.gz,39456,288,288,,complete,2026-12-02T14:57:47+0900
+2026-12-01,loop,1,kinki_loop_5m_road1_20261201.csv.gz,1729,287,288,2345,complete_with_gaps,2026-12-03T19:26:54+0900
+2026-12-01,loop,3,kinki_loop_5m_road3_20261201.csv.gz,23541,287,288,2345,complete_with_gaps,2026-12-03T19:26:13+0900
+2026-12-02,cctv,1,kinki_cctv_5m_road1_20261202.csv.gz,288,288,288,,complete,2026-12-03T19:25:11+0900
+2026-12-02,cctv,3,kinki_cctv_5m_road3_20261202.csv.gz,39456,288,288,,complete,2026-12-03T19:24:33+0900
+2026-12-02,loop,1,kinki_loop_5m_road1_20261202.csv.gz,1735,288,288,,complete,2026-12-03T19:23:19+0900
+2026-12-02,loop,3,kinki_loop_5m_road3_20261202.csv.gz,23623,288,288,,complete,2026-12-03T19:22:38+0900
