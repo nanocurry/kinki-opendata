@@ -1,0 +1,3 @@
+run_at_jst,feed_entries,feed_oldest_jst,feed_newest_jst,kinki_warning_entries,new_saved,failed,gap_suspected,warning_entries,deferred,feed
+2027-01-01T00:44:24+0900,7216,2026-12-25T00:33,2027-01-01T00:27,526,353,0,0,6101,0,extra
+2027-01-01T00:44:24+0900,596,2026-12-25T05:22,2026-12-31T23:35,28,33,0,0,404,0,other
